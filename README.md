@@ -1,3 +1,4 @@
-[🧬]([https://ornek-proje.com](https://cuneytinann.github.io/MBG-contents/)
- 
+[🧬](https://cuneytinann.github.io/MBG-contents/)
+
+ github.com/cuneytinann
  cuneytinann.github.io/MBG-contents
